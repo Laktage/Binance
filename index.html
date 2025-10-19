@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>InvestMachines — Single Page</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">InvestMachines</div>
+    <nav>
+      <button class="nav-btn" data-section="home">Home</button>
+      <button class="nav-btn" data-section="services">Services</button>
+      <button class="nav-btn" data-section="menu">Menu</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Home -->
+    <section id="home" class="view">
+      <div class="hero">
+        <h1>Welcome — choose a machine to invest</h1>
+        <p>Your balance: <strong id="balance">—</strong></p>
+      </div>
+
+      <section>
+        <h2>Available machines</h2>
+        <div id="machines" class="grid"></div>
+      </section>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="view" style="display:none">
+      <h1>Services</h1>
+      <div class="card">
+        <h3>Deposit</h3>
+        <p>Add funds to your wallet.</p>
+        <label>Amount</label>
+        <input id="deposit-amount" type="number" min="1" placeholder="Enter amount">
+        <button id="btn-deposit">Deposit</button>
+      </div>
+
+      <div class="card">
+        <h3>Withdraw</h3>
+        <p>Withdraw funds from your wallet.</p>
+        <label>Amount</label>
+        <input id="withdraw-amount" type="number" min="1" placeholder="Enter amount">
+        <button id="btn-withdraw">Withdraw</button>
+      </div>
+
+      <div id="services-msg" class="muted"></div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="view" style="display:none">
+      <h1>Menu</h1>
+
+      <section class="features">
+        <button class="feature">Markets</button>
+        <button class="feature">Trade</button>
+        <button class="feature">Wallet</button>
+        <button class="feature">Orders</button>
+        <button class="feature">History</button>
+      </section>
+
+      <section>
+        <h2>Machine investment details</h2>
+        <div id="machine-details" class="card"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
